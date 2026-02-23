@@ -1,5 +1,6 @@
 "use client"
 
+import Image from "next/image"
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { Phone, Menu, X } from "lucide-react"
@@ -35,18 +36,16 @@ export function Navbar() {
       }`}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-        <a href="#" className="flex items-center gap-2">
-          <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-[#2563EB]">
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              className="h-5 w-5"
-              stroke="white"
-              strokeWidth="2"
-            >
-              <circle cx="12" cy="12" r="3" />
-              <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
-            </svg>
+        <a href="#" className="flex items-center gap-3">
+          <div className="relative h-12 w-12 overflow-hidden rounded-lg bg-white shadow-sm">
+            <Image
+              src="/logo.png"
+              alt="ITECH System logo"
+              fill
+              sizes="48px"
+              className="object-contain p-1"
+              priority
+            />
           </div>
           <span className="font-mono text-lg font-bold tracking-tight text-white">
             ITECH SYSTEM
